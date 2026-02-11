@@ -111,17 +111,17 @@ SET date_converted = TRY_CONVERT(date, [date], 105);
 
 UPDATE PortfolioProject..Covid_Vaccinations
 SET date_converted = TRY_CONVERT(date, [date], 105);
-
+```
 
 ## 📊 Rolling Vaccination Calculation
 
-
+```sql
 SUM(vac.new_vaccinations)
 OVER (
     PARTITION BY dea.location
     ORDER BY dea.location, dea.date_converted
 )
-
+```
 ---
 
 ## 🧪 Advanced Features Used
