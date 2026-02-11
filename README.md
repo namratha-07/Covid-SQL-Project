@@ -126,12 +126,12 @@ OVER (
 
 ## 🧪 Advanced Features Used
 
--CTE for vaccination vs population analysis
--Temporary table to store rolling vaccination results
--Calculation of vaccination percentage from the rolling totals
+- CTE for vaccination vs population analysis
+- Temporary table to store rolling vaccination results
+- Calculation of vaccination percentage from the rolling totals
 
 ---
 
 ## 📁 Files in this Repository
--COVID Portfolio Project.sql
+- COVID Portfolio Project.sql
 → Contains all SQL queries used for data exploration and analysis.
