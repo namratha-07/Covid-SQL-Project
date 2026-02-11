@@ -112,10 +112,26 @@ SET date_converted = TRY_CONVERT(date, [date], 105);
 UPDATE PortfolioProject..Covid_Vaccinations
 SET date_converted = TRY_CONVERT(date, [date], 105);
 
+
+## 📊 Rolling Vaccination Calculation
+
+
 SUM(vac.new_vaccinations)
 OVER (
     PARTITION BY dea.location
     ORDER BY dea.location, dea.date_converted
 )
 
+---
 
+## 🧪 Advanced Features Used
+
+-CTE for vaccination vs population analysis
+-Temporary table to store rolling vaccination results
+-Calculation of vaccination percentage from the rolling totals
+
+---
+
+## 📁 Files in this Repository
+-COVID Portfolio Project.sql
+→ Contains all SQL queries used for data exploration and analysis.
